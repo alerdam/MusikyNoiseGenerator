@@ -1,6 +1,6 @@
 # Musiky Noise Generator
 
-Musicy Noise Generator is an experimental deep learning project aimed at exploring neural music synthesis. It treats music as a high-dimensional time-series signal and attempts to generate musical continuations using a Sequence-to-Sequence (Seq2Seq) approach.
+Musiky Noise Generator is an experimental deep learning project aimed at exploring neural music synthesis. It treats music as a high-dimensional time-series signal and attempts to generate musical continuations using a Sequence-to-Sequence (Seq2Seq) approach.
 
 > **Note:** This project is an experimental personal project. It is a playground for testing signal processing techniques and latent space representations in audio.
 
